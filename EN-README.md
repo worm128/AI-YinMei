@@ -11,7 +11,7 @@
 <p align="center"><img src="https://www.yinmei.vip/images/yinmei-cover.jpg" width="80%"/></p>
 
 ## Language
-[[中文](https://github.com/worm128/AI-YinMei) | [EN](https://github.com/worm128/AI-YinMei/blob/master/EN-README.md)]
+[[中文](https://github.com/worm128/AI-YinMei) | [EN](https://github.com/worm128/AI-YinMei/blob/master/EN-README.md) | [日本語](https://github.com/worm128/AI-YinMei/blob/master/JP-README.md)]
 
 ## Video Introduction  
 [Desktop Pet, Voiceprint, Voice, QQ Bot](https://www.bilibili.com/video/BV1kh5TzLEv6/) | [Powerful 2.0 Admin Backend + RAG Knowledge Base + KAG Diffusion Thinking + Long-Term Memory + Intent Analysis](https://www.bilibili.com/video/BV1vFqjYBEK7) <br>
