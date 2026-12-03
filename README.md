@@ -142,6 +142,9 @@ flowchart TB
 - cosyvoice2魔改：情感微调模型，改造后的[cosyvoice2](https://hub.docker.com/r/worm128/yinmei-cosyvoice)无论速度还是语音情感都有大幅提升，在docker仓库已经排名前5名
 - 聚合弹幕：支持抖音、B站、快手、斗鱼、虎牙、微信直播、QQ机器人等聚合直播弹幕
 
+## 展示效果：
+![首页](https://i0.hdslb.com/bfs/mall/mall/4e/9b/3daedd033aca2fc7025f088d7af23590.jpg@.webp) 
+
 ## 功能概览
 - **聚合弹幕：** 聚合直播弹幕，支持B站开发平台、napcat[QQ机器人]、barragefly[抖音、虎牙、快手、斗鱼]、微信直播、桌宠、后台聊天对话等9大来源渠道弹幕聚合显示。
 - **意图分析：** 10毫秒响应速度的意图分析，可以自主训练语料增加意图分类，当前为多头注意力机制，可以同时分析出意图分类+情感分类。
@@ -225,8 +228,14 @@ flowchart TB
 **启动成功：** 
 ![0.png](https://www.yinmei.vip/images/comm/4.png)  
 
-
 **访问地址：**  
 http://127.0.0.1:9000  
-![首页](https://www.yinmei.vip/images/monitor.png)  
+![首页](https://i0.hdslb.com/bfs/mall/mall/e6/98/789e6754064598994a96b3d182edf4f7.png@.webp)  
+![首页](https://i0.hdslb.com/bfs/mall/mall/19/79/28640e71550e2315893396d9b45a2db9.png@.webp)  
+![首页](https://i0.hdslb.com/bfs/mall/mall/08/7d/116ee937d38ea93bebc85ec520f8a3ef.png@.webp)  
+![首页](https://i0.hdslb.com/bfs/mall/mall/d8/22/e7c4c6e62677b9a9ee64656ceb1eea06.png@.webp)  
+![首页](https://i0.hdslb.com/bfs/mall/mall/10/51/ec1d2e1538f3359273936efe2ec4a263.png@.webp)  
+![首页](https://i0.hdslb.com/bfs/mall/mall/06/ab/03c84f7de312840c72136360bac72106.png@.webp)  
+![首页](https://i0.hdslb.com/bfs/mall/mall/ce/9e/5c2b4a7c73c490b21e7be59f422b4996.png@.webp)  
+
 
