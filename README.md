@@ -23,6 +23,79 @@ https://www.yinmei.vip/
 http://demo.yinmei.vip/  
 账号：admin &nbsp;&nbsp;密码：admin
 
+## 智能体流程图
+[点击查看](https://github.com/worm128/AI-YinMei/blob/master/吟美全链路流程.md) 
+```mermaid
+flowchart TB
+    subgraph IN["接入层"]
+        D1["B站 blivedm"]
+        D2["QQ / Q群 qbot"]
+        D3["让弹幕飞 barragefly"]
+        D4["微信直播 wxlive"]
+        D5["YouTube"]
+        D6["HTTP：桌宠 / Web / FastGPT"]
+        D7["定时任务：欢迎、闲置、礼物"]
+    end
+
+    subgraph GATE["入口层 EntranceCore"]
+        G1["msg_deal / qq_Chat"]
+        G2["chat：鉴黄、朗读、意图情感、指令汇聚"]
+        G3["msg_sec_deal：命令、视频、表情、搜索、搜图、画画、唱歌、换装、场景、积分、抽奖"]
+    end
+
+    subgraph PRE["预分析层（并行）"]
+        P1["短期记忆 chat_record"]
+        P2["视觉分析 VL"]
+        P3["身份判断 relations"]
+        P4["性格判断 emotion→character"]
+        P5["长期记忆 memory_search"]
+        P6["扩散思维 relation_query"]
+    end
+
+    subgraph DEC["决策层"]
+        V1["工具缓存判定 vcache"]
+        V2["渐进式披露 select_tools"]
+        V3["function call 循环"]
+    end
+
+    subgraph CAP["能力层"]
+        C1["MCP：stdio / sse"]
+        C2["自定义插件：module.class.func"]
+        C3["Agent Skill：读说明 + CLI"]
+        C4["普通聊天 LLM"]
+        C5["搜图 / 唱歌 / 画画 / 跳舞"]
+    end
+
+    subgraph OUT["输出层"]
+        O1["流式分句"]
+        O2["TTS 合成"]
+        O3["语音播放 / 表情 / 动作 / OBS"]
+        O4["WebSocket 字幕 / 弹幕聚合"]
+        O5["QQ 发送"]
+    end
+
+    subgraph STORE["存储层"]
+        S1["MongoDB chat_request"]
+        S2["MongoDB chat_record"]
+        S3["长期记忆向量库"]
+        S4["工具选择向量缓存"]
+        S5["MongoDB userinfo / 积分"]
+        S6["MongoDB func_call_list"]
+    end
+
+    IN --> GATE
+    D7 --> G1
+    GATE --> PRE
+    PRE --> DEC
+    DEC --> CAP
+    DEC --> C4
+    CAP --> OUT
+    C4 --> OUT
+    OUT --> STORE
+    DEC --> STORE
+```
+
+
 ## 下载软件
 [Docker版本](https://hub.docker.com/r/worm128/yinmei-core) | [Window版本](https://pan.baidu.com/s/11kIws0H0YITmwVucqoCWrA?pwd=6e74) | [Linux版本](https://pan.baidu.com/s/11kIws0H0YITmwVucqoCWrA?pwd=6e74)
 
