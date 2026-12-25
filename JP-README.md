@@ -20,7 +20,7 @@
 https://www.yinmei.vip/  
 
 ## ソフトウェアのダウンロード
-[Docker版](https://hub.docker.com/r/worm128/yinmei-core) | [Windows版](https://pan.baidu.com/s/13x67Auyaw4KwcPsrTX49aQ?pwd=75u7) | [Linux版](https://pan.baidu.com/s/13x67Auyaw4KwcPsrTX49aQ?pwd=75u7)
+[Docker版](https://hub.docker.com/r/worm128/yinmei-core) | [Windows版](https://pan.baidu.com/s/1_U5HUJtWyxx7EtEWq9bHfw?pwd=k8gc) | [Linux版](https://pan.baidu.com/s/1_U5HUJtWyxx7EtEWq9bHfw?pwd=k8gc)
 
 ## プロジェクト声明
 **オープンソース版：1.8.1**  
