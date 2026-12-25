@@ -21,7 +21,7 @@
 https://www.yinmei.vip/  
 
 ## Download the Software
-[Docker Version](https://hub.docker.com/r/worm128/yinmei-core) | [Windows Version](https://pan.baidu.com/s/13x67Auyaw4KwcPsrTX49aQ?pwd=75u7) | [Linux Version](https://pan.baidu.com/s/13x67Auyaw4KwcPsrTX49aQ?pwd=75u7)
+[Docker Version](https://hub.docker.com/r/worm128/yinmei-core) | [Windows Version](https://pan.baidu.com/s/1_U5HUJtWyxx7EtEWq9bHfw?pwd=k8gc) | [Linux Version](https://pan.baidu.com/s/1_U5HUJtWyxx7EtEWq9bHfw?pwd=k8gc)
 
 ## Project Statement
 **Open Source Version: 1.8.1**  
